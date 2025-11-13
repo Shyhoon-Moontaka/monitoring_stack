@@ -1,0 +1,19 @@
+Sample Screenshot Placeholder for Grafana Dashboard
+
+When alerts trigger, the Grafana dashboard would display something like this:
+
+[Monitoring Dashboard]
+
+CPU Usage Panel:
+- Graph showing CPU usage over time, with a red line crossing 70% threshold, indicating high CPU alert.
+
+Memory Usage Panel:
+- Graph showing memory usage percentage, potentially spiking.
+
+Request Latency Panel:
+- Graph showing 95th percentile request latency, with increased values during high load.
+
+Alert Notifications:
+- Top banner or sidebar showing active alerts: "High CPU usage detected on node-exporter:9100" and "App is down".
+
+Note: This is a text representation. In a real scenario, screenshots would be images showing the actual Grafana UI with graphs and alerts.
